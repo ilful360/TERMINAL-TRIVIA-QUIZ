@@ -57,7 +57,7 @@ Nice work! 👏
 
 ### Installation
 ```bash
-git clone https://github.com/<your-username>/trivia-quiz-cli.git
+git clone https://github.com/ilful360/trivia-quiz-cli.git
 cd trivia-quiz-cli
 pip install -r requirements.txt
 ```

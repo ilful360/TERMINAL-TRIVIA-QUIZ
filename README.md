@@ -67,16 +67,6 @@ pip install -r requirements.txt
 python trivia_quiz.py
 ```
 
-## Project structure
-```
-trivia-quiz-cli/
-├── trivia_quiz.py     # game logic
-├── requirements.txt   # dependencies
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
 ## Ideas to extend
 This is deliberately simple so there's plenty of room to make it your own:
 - Save high scores to a local JSON file and show a leaderboard
